@@ -8,7 +8,7 @@ import { SceneRail } from '@/components/SceneRail'
 const scenes = [
   { id: 'top', label: 'Reagent' },
   { id: 'studio', label: 'Studio' },
-  { id: 'f1', label: 'F1 ULTIMATE' },
+  { id: 'f1', label: 'OVERCUT' },
   { id: 'capline', label: 'Capline' },
   { id: 'synapseia', label: 'Synapseia Network' },
   { id: 'menhir', label: 'Menhir' },
@@ -184,13 +184,13 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="f1" data-scene="F1 ULTIMATE" className="scene scene-l">
+        <section id="f1" data-scene="OVERCUT" className="scene scene-l">
           <div className="col">
             <p className="tag">
               <span>02</span> Lab product · Playable online
             </p>
             <h2>
-              F1 ULTIMATE. <strong>A Formula 1 simulator in a browser tab.</strong>
+              OVERCUT. <strong>A Formula 1 simulator in a browser tab.</strong>
             </h2>
             <p>
               A racing simulator in Three.js and TypeScript. A rigid-body vehicle model with Pacejka tyres,

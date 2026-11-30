@@ -3,6 +3,7 @@
 ## 2026-11-30
 
 - F1 ULTIMATE section links to the playable game at https://overcut.erslabs.net (was https://f1.erslabs.net); the visible link text follows.
+- The F1 ULTIMATE section is renamed OVERCUT: nav label, HUD scene label and heading.
 
 ## 2026-11-25
 
