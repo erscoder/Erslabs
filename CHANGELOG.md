@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30
+
+- F1 ULTIMATE section links to the playable game at https://overcut.erslabs.net (was https://f1.erslabs.net); the visible link text follows.
+
 ## 2026-11-25
 
 - Reactor: the pointer no longer stirs the particles and a click no longer sends a ring; the hint is gone from the HUD.

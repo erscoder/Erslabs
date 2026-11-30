@@ -214,8 +214,8 @@ export default function Home() {
               The circuit beside this text is a sketch drawn for this page: 22 cars on a small lap simulation.
               It is not footage of the game.
             </p>
-            <a className="text-link" href="https://f1.erslabs.net">
-              f1.erslabs.net
+            <a className="text-link" href="https://overcut.erslabs.net">
+              overcut.erslabs.net
             </a>
           </div>
         </section>
