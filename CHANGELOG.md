@@ -4,6 +4,7 @@
 
 - F1 ULTIMATE section links to the playable game at https://overcut.erslabs.net (was https://f1.erslabs.net); the visible link text follows.
 - The F1 ULTIMATE section is renamed OVERCUT: nav label, HUD scene label and heading.
+- Lab products are ordered newest first: Menhir 02, OVERCUT 03, Capline 04, Synapseia Network 05. Sides alternate as before, the reactor scene table follows the new order, and "See what the lab shipped" and the footer Lab link now open Menhir.
 
 ## 2026-11-25
 

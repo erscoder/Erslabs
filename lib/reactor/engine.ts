@@ -23,10 +23,10 @@ interface Scene {
 const SCENES: Scene[] = [
   { shape: 0, side: 1, scale: 1.0, pitch: 0.14, spin: 0.22, sway: 0, alpha: 1 },
   { shape: 1, side: -1, scale: 0.88, pitch: 0.42, spin: 0.1, sway: 0, alpha: 0.9 },
-  { shape: 2, side: 1, scale: 1.0, pitch: 0.92, spin: 0.07, sway: 0, alpha: 1 },
-  { shape: 3, side: -1, scale: 1.0, pitch: 0.0, spin: 0, sway: 0.38, alpha: 1 },
-  { shape: 4, side: 1, scale: 0.95, pitch: 0.2, spin: 0.12, sway: 0, alpha: 1 },
-  { shape: 6, side: -1, scale: 0.92, pitch: 0.16, spin: 0.14, sway: 0, alpha: 1 },
+  { shape: 6, side: 1, scale: 0.92, pitch: 0.16, spin: 0.14, sway: 0, alpha: 1 },
+  { shape: 2, side: -1, scale: 1.0, pitch: 0.92, spin: 0.07, sway: 0, alpha: 1 },
+  { shape: 3, side: 1, scale: 1.0, pitch: 0.0, spin: 0, sway: 0.38, alpha: 1 },
+  { shape: 4, side: -1, scale: 0.95, pitch: 0.2, spin: 0.12, sway: 0, alpha: 1 },
   { shape: 5, side: 1, scale: 0.95, pitch: 0.16, spin: 0, sway: 0, alpha: 1 },
   { shape: 0, side: 0, scale: 1.2, pitch: 0.14, spin: 0.16, sway: 0, alpha: 0.3 },
 ]

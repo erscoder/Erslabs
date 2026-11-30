@@ -8,10 +8,10 @@ import { SceneRail } from '@/components/SceneRail'
 const scenes = [
   { id: 'top', label: 'Reagent' },
   { id: 'studio', label: 'Studio' },
+  { id: 'menhir', label: 'Menhir' },
   { id: 'f1', label: 'OVERCUT' },
   { id: 'capline', label: 'Capline' },
   { id: 'synapseia', label: 'Synapseia Network' },
-  { id: 'menhir', label: 'Menhir' },
   { id: 'process', label: 'Process' },
   { id: 'contact', label: 'Contact' },
 ]
@@ -145,7 +145,7 @@ export default function Home() {
               <a href="#contact" className="btn btn-primary">
                 Book a free call
               </a>
-              <a href="#f1" className="btn btn-ghost">
+              <a href="#menhir" className="btn btn-ghost">
                 See what the lab shipped
               </a>
             </div>
@@ -184,10 +184,47 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="f1" data-scene="OVERCUT" className="scene scene-l">
+        <section id="menhir" data-scene="Menhir" className="scene scene-l">
           <div className="col">
             <p className="tag">
-              <span>02</span> Lab product · Playable online
+              <span>02</span> Lab product · Prototype, measured
+            </p>
+            <h2>
+              Menhir. <strong>The coin built for the quantum era.</strong>
+            </h2>
+            <p>
+              A large quantum computer breaks the elliptic-curve signatures that guard today&apos;s coins. Menhir
+              has none. It is a fork of Bitcoin Core in which coins are spent with stateless hash-based
+              signatures (SLH-DSA, FIPS 205). Mining, commitments and signatures rest on one family of hash functions, SHA-2, and no
+              elliptic curve is reachable from the ledger. Outputs that are not post-quantum are rejected by
+              consensus from the first block.
+            </p>
+            <p>
+              The price is size. The prototype measures what a signature of that size costs before any capacity
+              decision is taken.
+            </p>
+            <dl className="figures">
+              {menhirFigures.map((f) => (
+                <div key={f.value}>
+                  <dt>{f.label}</dt>
+                  <dd>{f.value}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="note">
+              No network exists and no coin is offered: this is a prototype on a private test chain. The block
+              beside this text is a sketch drawn for this page.
+            </p>
+            <a className="text-link" href="https://menhir.erslabs.net">
+              menhir.erslabs.net
+            </a>
+          </div>
+        </section>
+
+        <section id="f1" data-scene="OVERCUT" className="scene scene-r">
+          <div className="col">
+            <p className="tag">
+              <span>03</span> Lab product · Playable online
             </p>
             <h2>
               OVERCUT. <strong>A Formula 1 simulator in a browser tab.</strong>
@@ -220,10 +257,10 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="capline" data-scene="Capline" className="scene scene-r">
+        <section id="capline" data-scene="Capline" className="scene scene-l">
           <div className="col">
             <p className="tag">
-              <span>03</span> Lab product · Launching
+              <span>04</span> Lab product · Launching
             </p>
             <h2>
               Capline. <strong>Captions written on the phone, so no audio leaves it.</strong>
@@ -251,10 +288,10 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="synapseia" data-scene="Synapseia Network" className="scene scene-l">
+        <section id="synapseia" data-scene="Synapseia Network" className="scene scene-r">
           <div className="col">
             <p className="tag">
-              <span>04</span> Lab product · Shipped engineering
+              <span>05</span> Lab product · Shipped engineering
             </p>
             <h2>
               Synapseia Network. <strong>Peers lend compute to autonomous research agents.</strong>
@@ -292,43 +329,6 @@ export default function Home() {
                 alt="The Synapseia Network dashboard: compute units, active nodes, the peer-to-peer network and a node graph"
               />
             </div>
-          </div>
-        </section>
-
-        <section id="menhir" data-scene="Menhir" className="scene scene-r">
-          <div className="col">
-            <p className="tag">
-              <span>05</span> Lab product · Prototype, measured
-            </p>
-            <h2>
-              Menhir. <strong>The coin built for the quantum era.</strong>
-            </h2>
-            <p>
-              A large quantum computer breaks the elliptic-curve signatures that guard today&apos;s coins. Menhir
-              has none. It is a fork of Bitcoin Core in which coins are spent with stateless hash-based
-              signatures (SLH-DSA, FIPS 205). Mining, commitments and signatures rest on one family of hash functions, SHA-2, and no
-              elliptic curve is reachable from the ledger. Outputs that are not post-quantum are rejected by
-              consensus from the first block.
-            </p>
-            <p>
-              The price is size. The prototype measures what a signature of that size costs before any capacity
-              decision is taken.
-            </p>
-            <dl className="figures">
-              {menhirFigures.map((f) => (
-                <div key={f.value}>
-                  <dt>{f.label}</dt>
-                  <dd>{f.value}</dd>
-                </div>
-              ))}
-            </dl>
-            <p className="note">
-              No network exists and no coin is offered: this is a prototype on a private test chain. The block
-              beside this text is a sketch drawn for this page.
-            </p>
-            <a className="text-link" href="https://menhir.erslabs.net">
-              menhir.erslabs.net
-            </a>
           </div>
         </section>
 
@@ -388,7 +388,7 @@ export default function Home() {
         <Logo className="logo" />
         <nav aria-label="Footer">
           <a href="#studio">Studio</a>
-          <a href="#f1">Lab</a>
+          <a href="#menhir">Lab</a>
           <a href="#process">Process</a>
           <a href="#contact">Contact</a>
           <a href="https://erscoder.com">erscoder.com</a>
