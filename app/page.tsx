@@ -215,8 +215,8 @@ export default function Home() {
               No network exists and no coin is offered: this is a prototype on a private test chain. The block
               beside this text is a sketch drawn for this page.
             </p>
-            <a className="text-link" href="https://menhir.erslabs.net">
-              menhir.erslabs.net
+            <a className="text-link" href="https://menhir-network.com">
+              menhir-network.com
             </a>
           </div>
         </section>
